@@ -145,11 +145,12 @@
   \vspace{2pt}
   \resumeSubHeadingListStart
     \small{\item{
-        \textbf{Languages:}{ C, C++, Python, Java, C\#, TypeScript/JavaScript, SQL} \\ \vspace{3pt}
-        \textbf{Systems \& Tools:}{ CUDA, OpenMP, Linux, GDB, CMake, Flex, Docker} \\ \vspace{3pt}
-        \textbf{Backend \& Data:}{ PostgreSQL, Redis, Node.js, .NET, DynamoDB} \\ \vspace{3pt}
-        \textbf{Cloud \& Web:}{ AWS (EC2, Lambda, S3), Azure, Firebase, React, HTMX, Tailwind CSS} \\ \vspace{3pt}
-        \textbf{ML \& Computer Vision:}{ TensorFlow, PyTorch, OpenCV}
+        \textbf{Languages:}{ TypeScript/JavaScript, Python, SQL, Java, C\#, C, C++} \\ \vspace{3pt}
+        \textbf{Backend \& Data:}{ Node.js, .NET, REST APIs, PostgreSQL, MySQL, DynamoDB, Redis} \\ \vspace{3pt}
+        \textbf{Frontend:}{ React, HTMX, Tailwind CSS} \\ \vspace{3pt}
+        \textbf{Cloud \& Systems:}{ AWS (EC2, Lambda, S3), Azure, Firebase, Docker, Linux} \\ \vspace{3pt}
+        \textbf{Testing:}{ unittest, Selenium} \\ \vspace{3pt}
+        \textbf{ML \& Computing:}{ TensorFlow, PyTorch, OpenCV, CUDA, OpenMP}
     }}
   \resumeSubHeadingListEnd
 %----------- WORK EXPERIENCE -----------
@@ -160,19 +161,27 @@
       {Docspot}{San Jose, California}
       {Backend Engineer 	\textbar{} Java, Python, Linux}{November 2025 \textbf{--} Present}
         \resumeItemListStart
-            \resumeItem{Built a web crawler that scrapes about 75,000 articles per day while respecting robots.txt to improve provider profiles.}
-            \resumeItem{Built a point-based system that matches article data to about 6 million providers in government datasets, improving completeness and attribution.}
+            \resumeItem{Built a Java and Python web crawler to collect about 75,000 articles per day for provider profiles while respecting robots.txt.}
+            \resumeItem{Built a point-based matching system to link articles to about 6 million providers in government datasets and fill gaps in provider profiles.}
+            \resumeItem{Built a data validation and cleaning pipeline to standardize provider attributes and reduce incorrect records.}
             \resumeItem{Tuned attribute matching weights with Bayesian optimization, improving provider extraction accuracy by 8\% across multiple datasets.}
-            \resumeItem{Created a validation and cleaning pipeline to standardize provider attributes and reduce incorrect records.}
-            \resumeItem{Standardized CLI guidelines and argument parsing to improve team workflows.}
+            \resumeItem{Built a regression test harness to catch changes in scraping and parsing behavior.}
+            \resumeItem{Standardized command-line guidelines and argument parsing to make tools more consistent for the team.}
         \resumeItemListEnd
     \resumeSubheading
       {Odoo}{Buffalo, New York}
       {Full Stack Developer Intern 	\textbar{} Python, JavaScript, PostgreSQL}{June 2023 \textbf{--} September 2023}
         \resumeItemListStart
+            \resumeItem{Built a 4-4-5 accounting schedule module in Python and JavaScript so businesses could report on custom fiscal periods.}
+            \resumeItem{Optimized SQL queries and PostgreSQL database access for fiscal schedule reporting.}
             \resumeItem{Wrote unit tests with 90\% coverage for default modules used in client solutions and refactored code for easier maintenance.}
-            \resumeItem{Optimized SQL queries and database access to improve fiscal schedule data retrieval.}
-            \resumeItem{Implemented a 4-4-5 accounting schedule module so businesses could manage custom fiscal periods and improve reporting accuracy.}
+        \resumeItemListEnd
+    \resumeSubheading
+      {Santa Clara University EPIC Lab}{Santa Clara, California}
+      {Research Assistant \textbar{} Python, JavaScript, XML, MySQL}{February 2022 \textbf{--} June 2023}
+        \resumeItemListStart
+            \resumeItem{Designed and built a web and mobile platform to help SCU students use public transit to reach local events and restaurants.}
+            \resumeItem{Created a REST API backed by MySQL to provide real-time routing for students.}
         \resumeItemListEnd
     \resumeSubHeadingListEnd 
 %----------- PROJECTS -----------
@@ -181,21 +190,9 @@
     \vspace{3pt}   
     \resumeSubHeadingListStart
     \resumeProjectHeading
-        {\textbf{Simple C Compiler} 	\textbar{} \emph{C++, Flex}}{}
+        {\href{https://github.com/8coolguy/leaderboard_app}{\textbf{Virtual Cycling Leaderboard}} 	\textbar{} \emph{Python, JavaScript, .NET, Firebase, Azure}}{}
         \resumeItemListStart
-            \resumeItem{Built a top-down parser that compiles a subset of C into x86 assembly.}
-            \resumeItem{Used Flex to tokenize C code and supported integer and floating-point arithmetic.}
-        \resumeItemListEnd
-     \resumeProjectHeading
-        {\href{https://github.com/8coolguy/distributed-backpropagation}{\textbf{Deep Neural Network Library}} 	\textbar{} \emph{C++, CUDA, OpenMP }}{}
-        \resumeItemListStart
-            \resumeItem{Designed a C++ neural network library with a PyTorch-like API and multiple activation and cost functions for ML experiments.}
-            \resumeItem{Wrote CUDA matrix kernels and compared serial CPU, OpenMP, and GPU training, achieving a 6x speedup.}
-        \resumeItemListEnd
-    \resumeProjectHeading
-        {\href{https://github.com/8coolguy/leaderboard_app}{\textbf{Virtual Cycling Leaderboard}} 	\textbar{} \emph{Azure, Firebase, Docker, .NET, Python}}{}
-        \resumeItemListStart
-            \resumeItem{Connected riders in virtual cycling rooms through BLE sensors to share speed, distance, heart rate, and cadence in real time.}
+            \resumeItem{Connected BLE sensors to a virtual cycling leaderboard to share 4 rider metrics in real time: speed, distance, heart rate, and cadence.}
             \resumeItem{Deployed a .NET API service that converts rider stats into downloadable FIT files for sports tracking apps.}
         \resumeItemListEnd
     \resumeSubHeadingListEnd
@@ -212,7 +209,6 @@
       \resumeItemListStart
         \resumeItem{\textbf{Activities:} President of Triathlon Club}
         \resumeItem{\textbf{Awards:} 2022 Santa Clara Inrix Hackathon Winner, 2024 Collegiate Triathlon All-American}
-        \resumeItem{\textbf{Coursework:} Compilers, Operating Systems, Advanced Algorithms}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
